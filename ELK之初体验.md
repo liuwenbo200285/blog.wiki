@@ -84,3 +84,4 @@
      kibana.index: ".kibana"   //kibana保存数据到ES时索引的名称
 ```
   启动后直接到settings里面设置好索引，就可以开始看数据，做图表了。
+  ![](https://github.com/liuwenbo200285/blog/blob/master/src/main/resources/img/elk-init.jpg?raw=true)
