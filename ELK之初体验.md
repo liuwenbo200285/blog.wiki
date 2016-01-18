@@ -1,6 +1,6 @@
 # ELK之初体验
-   由于所在部门在线上跑的服务越来越多，每个服务的owner都需要知道服务线上的情况以及根据异常日志定位问题，所以需要一个好的日志平台来管理这些日志以及分析日志，之前用的是大数据部门的ELK，体验不太好，但是经过初步分析感觉ELK的大部分功能都能解决我们的问题，而且还能快速上手，所以决定自己搭一个新的ELK。
-   ELK=Elasticsearch(日志存储层)+Logstash(日志收集层)+Kibana(日志展现层)
+   * 由于所在部门在线上跑的服务越来越多，每个服务的owner都需要知道服务线上的情况以及根据异常日志定位问题，所以需要一个好的日志平台来管理这些日志以及分析日志，之前用的是大数据部门的ELK，体验不太好，但是经过初步分析感觉ELK的大部分功能都能解决我们的问题，而且还能快速上手，所以决定自己搭一个新的ELK。
+ * **ELK=Elasticsearch(日志存储层)+Logstash(日志收集层)+Kibana(日志展现层)**
   
 ### Elasticsearch：   
  * 1、下载安装Elasticsearch，从https://www.elastic.co/downloads/elasticsearch下载Elasticsearch的RPM包，直接安装。
