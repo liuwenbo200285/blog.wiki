@@ -22,7 +22,7 @@
 * 2、配置Logstash：
     * Logstash配置主要分三个部分，input、filter、output。
     * 例如我要将打到rsyslog的日志通过json格式化后输入到Elasticsearch
- <code>
+ ```java
  input {
       udp {
           port => "5140"   #syslog端口号
@@ -55,10 +55,10 @@
         workers => 2
       }
   }
-  </code>
+```
   
-  从kafka拉取数据到ES
-  <code>
+ * 从kafka拉取数据到ES
+  ```java
   input{
      kafka {
       zk_connect => "127.0.0.1:2181,127.0.0.1:2181"
@@ -72,10 +72,15 @@
       codec => "plain"
     }
   }
- </code>
+```
+  
+ 
 ### Kibana:
-  之前旧的kibana是一个纯html+js包，所以要自己配置web服务器，新的kibana4已经打包好了一套web环境，配置好Elasticsearch的地址后，直接启动就可以使用了。
-  修改配置：
+  ##之前旧的kibana是一个纯html+js包，所以要自己配置web服务器，新的kibana4已经打包好了一套web环境，配置好Elasticsearch的地址后，直接启动就可以使用了。
+ * 修改配置：
+     
+```java
      elasticsearch.url: "http://localhost:9200"    //ES服务器地址
      kibana.index: ".kibana"   //kibana保存数据到ES时索引的名称
+```
   启动后直接到settings里面设置好索引，就可以开始看数据，做图表了。
