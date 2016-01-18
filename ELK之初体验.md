@@ -58,6 +58,7 @@
   </code>
   
   从kafka拉取数据到ES
+  <code>
   input{
      kafka {
       zk_connect => "127.0.0.1:2181,127.0.0.1:2181"
@@ -71,7 +72,7 @@
       codec => "plain"
     }
   }
-  
+ </code>
 ### Kibana:
   之前旧的kibana是一个纯html+js包，所以要自己配置web服务器，新的kibana4已经打包好了一套web环境，配置好Elasticsearch的地址后，直接启动就可以使用了。
   修改配置：
